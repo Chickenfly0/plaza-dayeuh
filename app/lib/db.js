@@ -146,7 +146,7 @@ export const DEFAULT_COMMENTS = [
 
 export const DEFAULT_PROMOS = [
   {
-    title: "DARI RELAWAN UNTUK UMKM NAIK KELAS",
+    title: "EKATALOG DAN EKOSISTEM DIGITAL UMKM",
     subtitle: "Ekosistem Digital Inklusif Kecamatan Dayeuhluhur",
     description: "Sinergi digital pemuda bersama karang taruna Cilacap Barat.",
     image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200",

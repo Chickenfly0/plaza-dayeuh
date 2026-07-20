@@ -6,7 +6,7 @@ export default function ContactPage() {
           <h1 className="text-3xl font-extrabold text-blue-950">Hubungi Kami</h1>
           <p className="text-slate-600 mt-3">Sampaikan pertanyaan, kolaborasi, atau bantuan teknis.</p>
           <div className="mt-6 space-y-3 text-sm">
-            <p><strong>Email:</strong> info@plazadayeuhluhur.com</p>
+            <p><strong>Email:</strong> info@dayeuhluhur.co.id</p>
             <p><strong>WhatsApp:</strong> 0858-0341-7383</p>
             <p><strong>Alamat:</strong> Pendopo Kecamatan Dayeuhluhur, Cilacap</p>
           </div>

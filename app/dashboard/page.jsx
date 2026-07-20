@@ -140,7 +140,7 @@ export default function DashboardPage() {
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
           <div>
             <h1 className="text-2xl font-bold flex items-center gap-2"><i className="fa-solid fa-gauge-high"></i> Dashboard Admin</h1>
-            <p className="text-sm text-slate-300 mt-1">Kelola konten website PlazaDayeuhluhur.com</p>
+            <p className="text-sm text-slate-300 mt-1">Kelola konten website Dayeuhluhur.co.id</p>
           </div>
           <div className="flex items-center gap-3">
             <span className="text-xs bg-white/10 px-3 py-1.5 rounded-lg flex items-center gap-2"><i className="fa-solid fa-circle-check text-emerald-400"></i> {adminUser}</span>

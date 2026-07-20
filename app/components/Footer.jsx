@@ -8,7 +8,7 @@ export default function Footer() {
           {/* Branding */}
           <div className="md:col-span-2">
             <span className="text-xl font-bold text-white tracking-tight">
-              Plaza<span className="text-amber-500">Dayeuhluhur</span>.com
+              Dayeuhluhur<span className="text-amber-500">.co.id</span>
             </span>
             <p className="mt-4 leading-relaxed max-w-sm">
               Wadah sinergi digital untuk mempromosikan aneka keunikan komoditas pertanian, rajutan anyaman, dan kuliner otentik Kecamatan Dayeuhluhur, Kabupaten Cilacap.
@@ -30,12 +30,12 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-semibold mb-4">Narahubung</h4>
             <p className="leading-relaxed">Pendopo Kantor Kecamatan Dayeuhluhur, Cilacap, Jawa Tengah</p>
-            <p className="mt-2 text-white font-semibold">Email: info@plazadayeuhluhur.com</p>
+            <p className="mt-2 text-white font-semibold">Email: info@dayeuhluhur.co.id</p>
             <p className="mt-1 text-white font-semibold">WhatsApp Admin: 0858-0341-7383</p>
           </div>
         </div>
         <div className="border-t border-slate-800 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p>&copy; {new Date().getFullYear()} PlazaDayeuhluhur.com. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Dayeuhluhur.co.id. All rights reserved.</p>
           <div className="flex gap-4">
             <a href="#" className="hover:text-white"><i className="fa-brands fa-instagram text-lg"></i></a>
             <a href="#" className="hover:text-white"><i className="fa-brands fa-facebook text-lg"></i></a>

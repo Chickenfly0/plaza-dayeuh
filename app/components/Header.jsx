@@ -27,15 +27,12 @@ export default function Header() {
         <div className="flex items-center justify-between h-20">
           {/* Logo & Tagline */}
           <Link href="/" className="flex items-center cursor-pointer">
-            <div className="bg-blue-600 text-white p-3 rounded-xl mr-3 flex items-center justify-center shadow-md">
-              <i className="fa-solid fa-store text-xl"></i>
-            </div>
             <div>
               <span className="text-xl font-bold text-blue-900 tracking-tight">
-                Plaza<span className="text-amber-500">Dayeuhluhur</span>.com
+                Dayeuhluhur<span className="text-amber-500">.co.id</span>
               </span>
               <p className="text-[10px] text-slate-500 hidden sm:block font-bold tracking-widest uppercase">
-                Dari Relawan Untuk UMKM Naik Kelas
+                eKatalog dan eKosistem Digital UMKM
               </p>
             </div>
           </Link>

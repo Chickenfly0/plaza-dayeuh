@@ -4,7 +4,7 @@ import Footer from './components/Footer';
 import LuhurAI from './components/LuhurAI';
 
 export const metadata = {
-  title: 'PlazaDayeuhluhur.com - Ekosistem Digital UMKM Kecamatan Dayeuhluhur',
+  title: 'Dayeuhluhur.co.id - Ekosistem Digital UMKM Kecamatan Dayeuhluhur',
   description: 'Wadah sinergi digital mandiri Karang Taruna dan relawan untuk mempromosikan produk kuliner, pertanian, kerajinan anyaman bambu Bingkeng, dan batik tulis khas Kecamatan Dayeuhluhur, Kabupaten Cilacap.',
   keywords: 'Dayeuhluhur, UMKM, Cilacap, Kopi Surian, Anyaman Bingkeng, Batik Wijayakusuma, Ekosistem Digital',
 };
