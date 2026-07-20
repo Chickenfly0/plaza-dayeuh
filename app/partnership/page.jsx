@@ -8,16 +8,7 @@ export default function PartnershipPage() {
   return (
     <section className="max-w-7xl mx-auto px-4 sm:px-6 py-12">
       <div className="bg-gradient-to-br from-amber-50 to-orange-100 rounded-3xl border border-amber-200 p-8 sm:p-10 overflow-hidden relative">
-        <div className="absolute right-0 top-0 opacity-10 text-[160px] pointer-events-none translate-x-12 -translate-y-10">
-          <i className="fa-solid fa-handshake-angle"></i>
-        </div>
-        <span className="bg-amber-600/10 border border-amber-500/30 text-amber-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider inline-block mb-4">
-          Kolaborasi & Sponsor
-        </span>
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">Dukung Keberlanjutan PLAZA DAYEUHLUHUR</h2>
-        <p className="text-slate-600 mt-4 max-w-3xl leading-relaxed">
-          Kami membuka peluang bagi instansi pemerintah, swasta, maupun perorangan untuk membantu operasional website dan program digitalisasi UMKM Dayeuhluhur.
-        </p>
+        <p className="text-xs sm:text-sm text-slate-600 mt-2 max-w-3xl leading-relaxed">Kami membuka kesempatan emas bagi Instansi Pemerintah, Swasta, UMKM Mandiri, maupun Perorangan untuk berkontribusi mendanai operasional hosting, domain, serta program pelatihan digital gratis untuk ratusan pedagang di perbatasan Jawa Tengah - Jawa Barat.</p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">

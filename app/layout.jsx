@@ -36,8 +36,6 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
-        <Header />
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight max-w-3xl">Dukung Keberlanjutan PLAZA DAYEUHLUHUR</h1>
         <main className="flex-grow">
           {children}
         </main>
