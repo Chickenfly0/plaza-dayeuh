@@ -4,7 +4,7 @@ import Footer from './components/Footer';
 import LuhurAI from './components/LuhurAI';
 
 export const metadata = {
-  title: 'Dayeuhluhur.co.id - Ekosistem Digital UMKM Kecamatan Dayeuhluhur',
+  title: 'PLAZA DAYEUHLUHUR - Ekosistem Digital UMKM Kecamatan Dayeuhluhur',
   description: 'Wadah sinergi digital mandiri Karang Taruna dan relawan untuk mempromosikan produk kuliner, pertanian, kerajinan anyaman bambu Bingkeng, dan batik tulis khas Kecamatan Dayeuhluhur, Kabupaten Cilacap.',
   keywords: 'Dayeuhluhur, UMKM, Cilacap, Kopi Surian, Anyaman Bingkeng, Batik Wijayakusuma, Ekosistem Digital',
 };
@@ -37,6 +37,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
         <Header />
+        <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight max-w-3xl">Dukung Keberlanjutan PLAZA DAYEUHLUHUR</h1>
         <main className="flex-grow">
           {children}
         </main>

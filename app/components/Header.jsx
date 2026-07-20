@@ -29,7 +29,7 @@ export default function Header() {
           <Link href="/" className="flex items-center cursor-pointer">
             <div>
               <span className="text-xl font-bold text-blue-900 tracking-tight">
-                Dayeuhluhur<span className="text-amber-500">.co.id</span>
+                PLAZA DAYEUHLUHUR
               </span>
               <p className="text-[10px] text-slate-500 hidden sm:block font-bold tracking-widest uppercase">
                 eKatalog dan eKosistem Digital UMKM

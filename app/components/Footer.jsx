@@ -8,7 +8,7 @@ export default function Footer() {
           {/* Branding */}
           <div className="md:col-span-2">
             <span className="text-xl font-bold text-white tracking-tight">
-              Dayeuhluhur<span className="text-amber-500">.co.id</span>
+              PLAZA DAYEUHLUHUR
             </span>
             <p className="mt-4 leading-relaxed max-w-sm">
               Wadah sinergi digital untuk mempromosikan aneka keunikan komoditas pertanian, rajutan anyaman, dan kuliner otentik Kecamatan Dayeuhluhur, Kabupaten Cilacap.
@@ -35,7 +35,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="border-t border-slate-800 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p>&copy; {new Date().getFullYear()} Dayeuhluhur.co.id. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} PLAZA DAYEUHLUHUR. All rights reserved.</p>
           <div className="flex gap-4">
             <a href="#" className="hover:text-white"><i className="fa-brands fa-instagram text-lg"></i></a>
             <a href="#" className="hover:text-white"><i className="fa-brands fa-facebook text-lg"></i></a>

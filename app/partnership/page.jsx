@@ -14,7 +14,7 @@ export default function PartnershipPage() {
         <span className="bg-amber-600/10 border border-amber-500/30 text-amber-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider inline-block mb-4">
           Kolaborasi & Sponsor
         </span>
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight max-w-3xl">Dukung Keberlanjutan Dayeuhluhur.co.id</h1>
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">Dukung Keberlanjutan PLAZA DAYEUHLUHUR</h2>
         <p className="text-slate-600 mt-4 max-w-3xl leading-relaxed">
           Kami membuka peluang bagi instansi pemerintah, swasta, maupun perorangan untuk membantu operasional website dan program digitalisasi UMKM Dayeuhluhur.
         </p>

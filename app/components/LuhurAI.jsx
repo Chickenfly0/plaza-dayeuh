@@ -8,7 +8,7 @@ export default function LuhurAI() {
   const [messages, setMessages] = useState([
     {
       id: 'welcome',
-      text: 'Sampurasun! 🙏 Selamat datang di **Dayeuhluhur.co.id**. Saya **LuhurAI**, asisten pintar Anda. \n\nTanyakan apa saja kepada saya, misal:',
+      text: 'Sampurasun! 🙏 Selamat datang di **PLAZA DAYEUHLUHUR**. Saya **LuhurAI**, asisten pintar Anda. \n\nTanyakan apa saja kepada saya, misal:',
       isUser: false,
       suggestions: [
         'Rekomendasi kopi terbaik di Dayeuhluhur',
@@ -47,7 +47,7 @@ export default function LuhurAI() {
       const merchants = getLocalData('dl_merchants');
       const products = getLocalData('dl_products');
 
-      const systemPrompt = `Anda adalah asisten virtual pintar bernama "LuhurAI" untuk website Dayeuhluhur.co.id (Kecamatan Dayeuhluhur, Cilacap).
+      const systemPrompt = `Anda adalah asisten virtual pintar bernama "LuhurAI" untuk website PLAZA DAYEUHLUHUR (Kecamatan Dayeuhluhur, Cilacap).
 Tugas Anda adalah mempromosikan UMKM lokal, memberikan informasi produk, dan membantu navigasi web.
 Tanggapi pertanyaan pengunjung secara ramah, penuh semangat, sopan, dan gunakan sedikit sisipan istilah ramah Sunda/Jawa (seperti "Sampurasun", "Sobat Luhur", "Akang", "Teteh") untuk mencerminkan nuansa perbatasan Dayeuhluhur.
 

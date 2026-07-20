@@ -379,7 +379,7 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8">
               <span className="bg-amber-600/10 border border-amber-500/30 text-amber-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3 inline-block">Kesempatan Berkolaborasi & Sponsor</span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">Dukung Keberlanjutan Dayeuhluhur.co.id</h2>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">Dukung Keberlanjutan PLAZA DAYEUHLUHUR</h2>
               <p className="text-xs sm:text-sm text-slate-600 mt-2 max-w-3xl leading-relaxed">Kami membuka kesempatan emas bagi Instansi Pemerintah, Swasta, UMKM Mandiri, maupun Perorangan untuk berkontribusi mendanai operasional hosting, domain, serta program pelatihan digital gratis untuk ratusan pedagang di perbatasan Jawa Tengah - Jawa Barat.</p>
             </div>
             <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-center">
